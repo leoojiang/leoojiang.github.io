@@ -76,7 +76,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 8677
+/Length 8634
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -151,7 +151,7 @@ q
 1 0 0 1 0 0 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (Senior Software Engineer, Fabric Spark Team) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (Senior Software Engineer, Azure Data) Tj T* ET
 Q
 Q
 q
@@ -197,7 +197,7 @@ q
 q
 BT 1 0 0 1 6 26 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
 0 0 0 rg
-BT 1 0 0 1 15.5 26 Tm /F3 10 Tf 12 TL (Built a 300-case benchmark and regression suite covering code generation, error correction, performance diagnosis, and tool) Tj T* (use; redesigned context assembly across notebook cells, jobs, applications, and errors to improve diagnosis efficiency 5x and) Tj T* (cut token use ~90%.) Tj T* ET
+BT 1 0 0 1 15.5 26 Tm /F3 10 Tf 12 TL (Cut mean time from acknowledgment to mitigation for customer incidents from 30 hours to under 6 with the diagnostic agent.) Tj T* (Built a 300-case regression suite and cut token use by ~90% by refining the context supplied to the agent.) Tj T* ET
 Q
 Q
 q
@@ -456,7 +456,7 @@ q
 1 0 0 1 368.3194 0 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F4 10 Tf 12 TL 108.5153 0 Td (Jul 2016) Tj T* -108.5153 0 Td ET
+BT 1 0 0 1 0 2 Tm /F4 10 Tf 12 TL 59.3553 0 Td (Sep 2012 \226 Jun 2016) Tj T* -59.3553 0 Td ET
 Q
 Q
 q
@@ -522,11 +522,11 @@ xref
 0000000571 00000 n 
 0000000745 00000 n 
 0000000964 00000 n 
-0000009693 00000 n 
-0000009758 00000 n 
-0000009866 00000 n 
-0000009975 00000 n 
-0000010085 00000 n 
+0000009650 00000 n 
+0000009715 00000 n 
+0000009823 00000 n 
+0000009932 00000 n 
+0000010042 00000 n 
 trailer
 <<
 /Size 14
@@ -534,5 +534,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-10196
+10153
 %%EOF
