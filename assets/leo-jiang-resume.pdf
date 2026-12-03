@@ -20,7 +20,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Annots [ 5 0 R 6 0 R ]
+/Annots [ 5 0 R 6 0 R 13 0 R ]
 /Contents 7 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
@@ -42,7 +42,7 @@ endobj
 /URI (mailto\072leojiang2077\100gmail\056com)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 230.5845 719.5712 324.1215 730.3712 ]
+/Rect [ 181.0575 719.5712 274.5945 730.3712 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -55,14 +55,14 @@ endobj
 /URI (tel\072\05316503394926)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 330.4215 719.5712 381.4155 730.3712 ]
+/Rect [ 280.8945 719.5712 331.8885 730.3712 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Length 8583
+/Length 8611
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -76,7 +76,7 @@ Q
 q
 1 0 0 1 47.63906 719.3712 cm
 q
-BT 1 0 0 1 0 2 Tm 182.9454 0 Td 11 TL /F3 9 Tf 0 0 0 rg (leojiang2077@gmail.com | 650-339-4926) Tj T* -182.9454 0 Td ET
+BT 1 0 0 1 0 2 Tm 133.4184 0 Td 11 TL /F3 9 Tf 0 0 0 rg (leojiang2077@gmail.com | 650-339-4926 | linkedin.com/in/leoojiang) Tj T* -133.4184 0 Td ET
 Q
 Q
 q
@@ -496,27 +496,42 @@ endobj
 /Type /Font
 >>
 endobj
+13 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 338.1885 719.57 430.9425 730.37 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057leoojiang\057)
+>>
+/P 4 0 R
+>>
+endobj
 xref
-0 13
+0 14
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000113 00000 n 
 0000000162 00000 n 
-0000000375 00000 n 
-0000000565 00000 n 
-0000000739 00000 n 
-0000009374 00000 n 
-0000009438 00000 n 
-0000009545 00000 n 
-0000009654 00000 n 
-0000009764 00000 n 
+0000000382 00000 n 
+0000000572 00000 n 
+0000000746 00000 n 
+0000009409 00000 n 
+0000009473 00000 n 
+0000009580 00000 n 
+0000009689 00000 n 
+0000009799 00000 n 
+0000009910 00000 n 
 trailer
 <<
-/Size 13
+/Size 14
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-9875
+10130
 %%EOF
