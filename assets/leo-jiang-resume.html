@@ -153,6 +153,28 @@
       header { display: grid; grid-template-columns: 1fr; gap: 4px; }
       .resume-download { justify-self: end; }
     }
+  
+    html { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.24; }
+    main { padding: .38in .47in; }
+    h1 { font-size: 22pt; }
+    h2 { font-size: 11.5pt; }
+    h3 { font-size: 10.8pt; }
+    .position { font-weight: 400; }
+    .dates, address { font-size: 9.5pt; }
+    .dates { font-weight: 400; color: var(--muted); }
+    @media screen {
+      html { font-size: 16px; line-height: 1.45; }
+      main { width: min(100%, 940px); }
+      h2 { font-size: 17px; }
+      h3 { font-size: 17px; }
+      .dates, address { font-size: 14px; }
+      article { margin-top: 16px; }
+      li { margin: 5px 0; }
+    }
+    @media screen and (max-width: 600px) {
+      main { padding: 22px 18px; }
+      .role-line, .education-row { gap: 3px; }
+    }
   </style>
 </head>
 <body>
@@ -163,22 +185,15 @@
       <address>Stanford, CA, USA<br><a href="mailto:leojiang2077@gmail.com">leojiang2077@gmail.com</a> | <a href="tel:+16503394926">650-339-4926</a> | <a href="https://www.linkedin.com/in/leoojiang/">linkedin.com/in/leoojiang</a></address>
     </header>
 
-    <section class="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Skills</h2>
-      <p><strong>Programming languages:</strong> Java, Scala, Python, C#</p>
-      <p><strong>Data and distributed systems:</strong> Spark, Flink, Hadoop, SQL, ETL, stream/batch processing, exactly-once semantics</p>
-      <p><strong>AI and agent systems:</strong> LLM agents, RAG, MCP, tool orchestration, evaluation and benchmarking</p>
-    </section>
+
 
     <section aria-labelledby="experience-heading">
       <h2 id="experience-heading">Experience</h2>
 
       <article>
-        <div class="role-line">
-          <h3>Senior Software Engineer, Azure Data</h3>
+        <div class="role-line"><h3>Microsoft <span class="position">· Senior Software Engineer, Azure Data</span></h3>
           <span class="dates">Jul 2022 - Jul 2026</span>
         </div>
-        <p class="role">Microsoft</p>
         <ul>
           <li>Led architecture and 0-to-1 delivery of the Microsoft Fabric Spark coding and diagnostic agent across 50+ countries and regions, owning prompt orchestration, multi-turn tool execution, and the tool registry.</li>
           <li>Cut mean time from acknowledgment to mitigation for customer incidents from 30 hours to under 6 with the diagnostic agent. Built a 300-case regression suite and cut token use by ~90% by refining the context supplied to the agent.</li>
@@ -189,11 +204,9 @@
       </article>
 
       <article>
-        <div class="role-line">
-          <h3>Senior Software Engineer, Advertising Data Team</h3>
+        <div class="role-line"><h3>JD.com <span class="position">· Senior Software Engineer, Advertising Data Team</span></h3>
           <span class="dates">Aug 2020 - Jul 2022</span>
         </div>
-        <p class="role">JD.com</p>
         <ul>
           <li>Built a Flink-based advertising data platform processing ~1B events per day from JD.com and external channels, with pluggable sources and sinks and exactly-once processing for core pipelines.</li>
           <li>Defined consistency and latency by workload: strong consistency for billing and reconciliation, eventual consistency for analytical paths, typical end-to-end latency under 30 seconds, and 2-3 seconds for time-sensitive budget-overspend controls.</li>
@@ -202,11 +215,9 @@
       </article>
 
       <article>
-        <div class="role-line">
-          <h3>Software Engineer, Data Platform Team</h3>
+        <div class="role-line"><h3>Xiaomi <span class="position">· Software Engineer, Data Platform Team</span></h3>
           <span class="dates">May 2018 - Jul 2020</span>
         </div>
-        <p class="role">Xiaomi</p>
         <ul>
           <li>Developed Spark and Flink ETL pipelines that ingested client-side telemetry and funnel events, transformed them into warehouse tables, and powered downstream analytics and video recommendation workloads.</li>
           <li>Built a SQL-based data workflow platform and an internal self-service BI system that routed query results through callbacks into dashboards, reducing report delivery from days to minutes.</li>
@@ -214,16 +225,21 @@
       </article>
 
       <article>
-        <div class="role-line">
-          <h3>Software Engineer, Data Team</h3>
+        <div class="role-line"><h3>AskingData <span class="position">· Software Engineer, Data Team</span></h3>
           <span class="dates">Dec 2016 - Apr 2018</span>
         </div>
-        <p class="role">AskingData</p>
         <ul>
           <li>Built distributed crawlers that collected billions of SKU records from Amazon, Taobao, and JD.com, with resilience to IP throttling, CAPTCHA, obfuscation, and encrypted payloads.</li>
           <li>Created Spark pipelines to clean, normalize, and deduplicate product and sales data, then developed sales forecasting models for downstream market analysis.</li>
         </ul>
       </article>
+    </section>
+
+    <section class="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <p><strong>Programming languages:</strong> Java, Scala, Python, C#</p>
+      <p><strong>Data and distributed systems:</strong> Spark, Flink, Hadoop, SQL, ETL, stream/batch processing, exactly-once semantics</p>
+      <p><strong>AI and agent systems:</strong> LLM agents, RAG, MCP, tool orchestration, evaluation and benchmarking</p>
     </section>
 
     <section aria-labelledby="education-heading">
