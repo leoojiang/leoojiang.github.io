@@ -8,14 +8,14 @@
   <style>
     :root {
       color-scheme: light;
+      --accent-ink: #a9583e;
+      --accent-hover: #87432f;
+      --on-accent: #faf9f5;
       --ink: #111111;
       --muted: #404040;
       --line: #8a8a8a;
       --paper: #ffffff;
       --canvas: #ececec;
-      --accent-ink: #a9583e;
-      --accent-hover: #87432f;
-      --on-accent: #faf9f5;
     }
     * { box-sizing: border-box; }
     html {
@@ -112,11 +112,6 @@
     .education-row p { margin: 0; }
     .degree { color: var(--muted); }
     @page { size: Letter; margin: 0; }
-    .resume-contact {
-      display: grid;
-      justify-items: end;
-      gap: 10px;
-    }
     .resume-download {
       display: inline-flex;
       align-items: center;
@@ -149,28 +144,27 @@
         box-shadow: none;
       }
       header, .role-line, .education-row { grid-template-columns: 1fr; }
-      .resume-contact { justify-self: end; }
+      address { text-align: left; }
+    }
+    html { font-family: "Times New Roman", serif; }
+    header { display: block; text-align: center; border: 0; }
+    header address { margin-top: 5px; text-align: center; white-space: normal; }
+    @media screen {
+      header { display: grid; grid-template-columns: 1fr; gap: 4px; }
+      .resume-download { justify-self: end; }
     }
   </style>
 </head>
 <body>
   <main aria-label="Leo Jiang resume">
     <header>
-      <div>
-        <h1>Leo Jiang</h1>
-        <p class="headline">Senior Software Engineer | Distributed Systems, Data Platforms, and AI Agents</p>
-      </div>
-      <div class="resume-contact">
-        <a class="resume-download" href="leo-jiang-resume.pdf" download>Download PDF</a>
-        <address>
-          <a href="mailto:leojiang2077@gmail.com">leojiang2077@gmail.com</a><br>
-          Stanford, CA
-        </address>
-      </div>
+      <a class="resume-download" href="leo-jiang-resume.pdf" download>Download PDF</a>
+      <h1>Leo Jiang</h1>
+      <address><a href="mailto:leojiang2077@gmail.com">leojiang2077@gmail.com</a> | <a href="tel:+16503394926">650-339-4926</a></address>
     </header>
 
     <section class="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Technical Skills</h2>
+      <h2 id="skills-heading">Skills</h2>
       <p><strong>Programming languages:</strong> Java, Scala, Python, C#</p>
       <p><strong>Data and distributed systems:</strong> Spark, Flink, Hadoop, SQL, ETL, stream/batch processing, exactly-once semantics</p>
       <p><strong>AI and agent systems:</strong> LLM agents, RAG, MCP, tool orchestration, evaluation and benchmarking</p>
@@ -181,13 +175,13 @@
 
       <article>
         <div class="role-line">
-          <h3>Microsoft</h3>
+          <h3>Senior Software Engineer, Fabric Spark Team</h3>
           <span class="dates">Jul 2022 - Jul 2026</span>
         </div>
-        <p class="role">Senior Software Engineer, Fabric Spark Team</p>
+        <p class="role">Microsoft</p>
         <ul>
-          <li>Led the architecture and 0-to-1 delivery of the Microsoft Fabric Spark coding and diagnostic agent across 50+ countries and regions, owning prompt orchestration, multi-turn tool execution, and the tool registry.</li>
-          <li>Built a 300-case benchmark and regression suite covering code generation, error correction, performance diagnosis, and tool use; redesigned context assembly across notebook cells, jobs, applications, and errors to improve diagnosis efficiency 5x and cut token use about 90%.</li>
+          <li>Led architecture and 0-to-1 delivery of the Microsoft Fabric Spark coding and diagnostic agent across 50+ countries and regions, owning prompt orchestration, multi-turn tool execution, and the tool registry.</li>
+          <li>Built a 300-case benchmark and regression suite covering code generation, error correction, performance diagnosis, and tool use; redesigned context assembly across notebook cells, jobs, applications, and errors to improve diagnosis efficiency 5x and cut token use ~90%.</li>
           <li>Grounded diagnoses in production evidence by building a Spark-domain RAG knowledge base and exposing job, stage, executor, driver, Livy log, and History Server data through MCP tools; open-sourced reusable Spark skills in Microsoft’s <a href="https://github.com/microsoft/skills-for-fabric">skills-for-fabric</a> project.</li>
           <li>Designed and shipped Spark Advisor, which analyzes Spark events, logical plans, and logs within an application to surface real-time diagnostic and performance recommendations.</li>
           <li>Built a background service that models repeated notebook and Spark application runs for a platform supporting 10M+ applications per day, detecting duration and I/O regressions, identifying outliers, and performing root-cause analysis; published the RCA work at VLDB 2025.</li>
@@ -196,12 +190,12 @@
 
       <article>
         <div class="role-line">
-          <h3>JD.com</h3>
+          <h3>Senior Software Engineer, Advertising Data Team</h3>
           <span class="dates">Aug 2020 - Jul 2022</span>
         </div>
-        <p class="role">Senior Software Engineer, Advertising Data Team</p>
+        <p class="role">JD.com</p>
         <ul>
-          <li>Built a Flink-based advertising data platform processing about 1B events per day from JD.com and external channels, with pluggable sources and sinks and exactly-once processing for core pipelines.</li>
+          <li>Built a Flink-based advertising data platform processing ~1B events per day from JD.com and external channels, with pluggable sources and sinks and exactly-once processing for core pipelines.</li>
           <li>Defined consistency and latency by workload: strong consistency for billing and reconciliation, eventual consistency for analytical paths, typical end-to-end latency under 30 seconds, and 2-3 seconds for time-sensitive budget-overspend controls.</li>
           <li>Engineered disaster recovery and end-to-end load testing for major commerce peaks; delivered a 500K-QPS real-time aggregation system that counted participants and monetary amounts by campaign round for the 2022 CCTV Spring Festival Gala red-packet campaign.</li>
         </ul>
@@ -209,10 +203,10 @@
 
       <article>
         <div class="role-line">
-          <h3>Xiaomi</h3>
+          <h3>Software Engineer, Data Platform Team</h3>
           <span class="dates">May 2018 - Jul 2020</span>
         </div>
-        <p class="role">Software Engineer, Data Platform Team</p>
+        <p class="role">Xiaomi</p>
         <ul>
           <li>Developed Spark and Flink ETL pipelines that ingested client-side telemetry and funnel events, transformed them into warehouse tables, and powered downstream analytics and video recommendation workloads.</li>
           <li>Built a SQL-based data workflow platform and an internal self-service BI system that routed query results through callbacks into dashboards, reducing report delivery from days to minutes.</li>
@@ -221,10 +215,10 @@
 
       <article>
         <div class="role-line">
-          <h3>AskingData</h3>
+          <h3>Software Engineer, Data Team</h3>
           <span class="dates">Dec 2016 - Apr 2018</span>
         </div>
-        <p class="role">Software Engineer, Data Team</p>
+        <p class="role">AskingData</p>
         <ul>
           <li>Built distributed crawlers that collected billions of SKU records from Amazon, Taobao, and JD.com, with resilience to IP throttling, CAPTCHA, obfuscation, and encrypted payloads.</li>
           <li>Created Spark pipelines to clean, normalize, and deduplicate product and sales data, then developed sales forecasting models for downstream market analysis.</li>
@@ -236,7 +230,7 @@
       <h2 id="education-heading">Education</h2>
       <div class="education-row">
         <p><strong>Huazhong University of Science and Technology</strong><br><span class="degree">Bachelor’s degree</span></p>
-        <p class="dates">Sep 2012 - Jul 2016</p>
+        <p class="dates">Jul 2016</p>
       </div>
     </section>
   </main>
